@@ -100,6 +100,14 @@ mayafileitem.save(path, objects=objects)
 mayafileitem.load(path)
 ```
 
+### Parent Constraint Item (Development)
+
+Daving and loading a constraint from your scene . 
+
+it's working! But it needs a lot of love...
+
+
+
 ### Example Item
 
 If you would like to create a custom item for saving and loading different data types, then please have a look at the [exampleitem.py](exampleitem.py)
